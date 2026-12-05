@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="tHF8hS" name="Pirouss Meter 3" projectType="audioplug" useAppConfig="0"
+              addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1" companyName="Pirouss"
+              companyWebsite="www.pirouss.com" pluginFormats="buildStandalone,buildVST3"
+              pluginManufacturerCode="Piro" pluginCode="PM30" pluginVST3Category="Analyzer">
+  <MAINGROUP id="i9YxY1" name="Pirouss Meter 3">
+    <GROUP id="{26190F28-9F79-3403-C746-EEDE689ACDBC}" name="DSP">
+      <FILE id="y2v8PO" name="PeakAverageDSP.cpp" compile="1" resource="0"
+            file="Source/DSP/PeakAverageDSP.cpp"/>
+      <FILE id="ziF1OR" name="PeakAverageDSP.h" compile="0" resource="0"
+            file="Source/DSP/PeakAverageDSP.h"/>
+      <FILE id="KJTT6a" name="PPMDsp.cpp" compile="1" resource="0" file="Source/DSP/PPMDsp.cpp"/>
+      <FILE id="FXeR7u" name="PPMDsp.h" compile="0" resource="0" file="Source/DSP/PPMDsp.h"/>
+      <FILE id="pftVSc" name="TPDsp.cpp" compile="1" resource="0" file="Source/DSP/TPDsp.cpp"/>
+      <FILE id="UB5oBr" name="TPDsp.h" compile="0" resource="0" file="Source/DSP/TPDsp.h"/>
+    </GROUP>
+    <GROUP id="{51E5F91B-6ACB-15F3-E27F-ED19533D1DD9}" name="Source">
+      <FILE id="N5DOPp" name="PluginProcessor.cpp" compile="1" resource="0"
+            file="Source/PluginProcessor.cpp"/>
+      <FILE id="yH7khY" name="PluginProcessor.h" compile="0" resource="0"
+            file="Source/PluginProcessor.h"/>
+      <FILE id="QxjHiX" name="PluginEditor.cpp" compile="1" resource="0"
+            file="Source/PluginEditor.cpp"/>
+      <FILE id="NNpnaA" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+    </GROUP>
+    <GROUP id="{21E81C4F-C5AB-95A9-A865-9A45F35FB3C9}" name="UI">
+      <GROUP id="{D44396CF-A2E3-A908-5265-C780A387A934}" name="Bargraph">
+        <FILE id="Q4m6cf" name="averageMeter.cpp" compile="1" resource="0"
+              file="Source/UI/Bargraph/averageMeter.cpp"/>
+        <FILE id="CTHafa" name="averageMeter.h" compile="0" resource="0" file="Source/UI/Bargraph/averageMeter.h"/>
+        <FILE id="jztzAE" name="peakMeter.cpp" compile="1" resource="0" file="Source/UI/Bargraph/peakMeter.cpp"/>
+        <FILE id="MyHmJ6" name="peakMeter.h" compile="0" resource="0" file="Source/UI/Bargraph/peakMeter.h"/>
+      </GROUP>
+      <GROUP id="{6385DF7C-9865-1C55-B864-A839B90A65D8}" name="Buttons">
+        <FILE id="n4qaHw" name="PiroussButton.h" compile="0" resource="0" file="Source/UI/Buttons/PiroussButton.h"/>
+        <FILE id="M9r88e" name="PiroussSlider.h" compile="0" resource="0" file="Source/UI/Buttons/PiroussSlider.h"/>
+      </GROUP>
+      <GROUP id="{B7123E01-AF92-722D-7FD7-242CB56E9325}" name="header">
+        <FILE id="bgfDDd" name="PiroussHeader.cpp" compile="1" resource="0"
+              file="Source/UI/header/PiroussHeader.cpp"/>
+        <FILE id="siQbC6" name="PiroussHeader.h" compile="0" resource="0" file="Source/UI/header/PiroussHeader.h"/>
+      </GROUP>
+    </GROUP>
+    <FILE id="URyYVX" name="juce_logo.png" compile="0" resource="1" file="Source/juce_logo.png"/>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_plugin_client" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors_headless" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_dsp" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1" JUCE_VST3_CAN_REPLACE_VST2="0"/>
+  <EXPORTFORMATS>
+    <VS2026 targetFolder="Builds/VisualStudio2026">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="D Pirouss Meter 3"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="R Pirouss Meter 3" useRuntimeLibDLL="0"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_dsp" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../JUCE/modules"/>
+      </MODULEPATHS>
+    </VS2026>
+  </EXPORTFORMATS>
+</JUCERPROJECT>
